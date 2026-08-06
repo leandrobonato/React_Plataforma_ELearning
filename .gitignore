@@ -1,0 +1,31 @@
+# Dependências
+node_modules/
+
+# Ambiente
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# Banco de dados SQLite (Prisma) — migrations/ ficam versionadas
+backend/prisma/*.db
+backend/prisma/*.db-journal
+backend/prisma/dev.db*
+
+# Build
+frontend/dist/
+backend/dist/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Testes
+coverage/
